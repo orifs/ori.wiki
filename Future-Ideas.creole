@@ -21,3 +21,8 @@ grafting should tie into orisync
 * OriSync automatically detect interface and config to change it
 
 * Security support for grafting
+
+Bugs:
+* Bitbucket #19: oridb rebuildindex
+* Bitbucket #5: Cleanup staging (tmp directory) and reapply final snapshot => if the journal shows no inprogress data erase the tmp files
+* Close any remaining bugs that are probably fixed in 0.8.2
