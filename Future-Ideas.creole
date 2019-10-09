@@ -1,0 +1,19 @@
+* Improve snapshotting and garbage collection policy
+
+{{{
+.ori/orisync.conf:
+snapfrequency <time>
+retention 1 frequncy timelimit
+retention 2 frequncy timelimit
+retention 3 frequncy timelimit
+}}}
+
+* Official support for grafting
+Two new commands:
+export -> exports a directory as a new virtual ori file system
+import -> imports the file system into your file system
+graft sync -> exchange changes with another machine
+
+grafting should tie into orisync
+
+* OriSync automatically detect the subnet
