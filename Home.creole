@@ -85,3 +85,8 @@ Enable Google CPU Profiler (library required).
 {{{
 scons WITH_GOOGLEPROF=1
 }}}
+
+Clang static analyzer
+{{{
+scons check
+}}}
