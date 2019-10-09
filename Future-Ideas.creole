@@ -19,3 +19,5 @@ graft sync -> exchange changes with another machine
 grafting should tie into orisync
 
 * OriSync automatically detect interface and config to change it
+
+* Security support for grafting
