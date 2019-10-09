@@ -9,10 +9,12 @@ retention 3 frequncy timelimit
 }}}
 
 * Official support for grafting
+{{{
 Two new commands:
 export -> exports a directory as a new virtual ori file system
 import -> imports the file system into your file system
 graft sync -> exchange changes with another machine
+}}}
 
 grafting should tie into orisync
 
