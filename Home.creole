@@ -88,5 +88,5 @@ scons WITH_GOOGLEPROF=1
 
 Clang static analyzer
 {{{
-scons check
+scan-build scons
 }}}
