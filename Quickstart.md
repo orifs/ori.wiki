@@ -1,4 +1,4 @@
-# ORI Quickstart
+# Ori Quickstart
 
 *Welcome! We're excited that you want to use ORI. Here are some steps to get started.*
 
